@@ -1,27 +1,28 @@
 # Hi, I'm Ramin Khoie 👋
 
-Frontend Developer specializing in building scalable, accessible, and high-performance web applications. Currently focused on mastering the modern React ecosystem and preparing for professional opportunities in Germany.
+I build clean, fast landing pages and small front-end interfaces for small businesses.
 
-## 🎯 Core Focus & Philosophy
-- **Type-Safety First:** Strict TypeScript is not an option; it is the foundation of maintainable code.
-- **Test-Driven Mindset:** Believing that untested code is broken code. Proficient in writing robust Unit and Integration tests.
-- **Clean Architecture:** Writing modular, readable, and self-documenting code that scales with the business.
-- **Accessibility (a11y):** Committed to building inclusive web experiences following WCAG standards.
+Right now I’m focused on **conversion-focused landing pages** — 5 sections, mobile-first, delivered in 5 days for a flat **$200**.
 
-## 🛠️ Technical Stack
-- **Languages:** TypeScript, JavaScript (ES6+), HTML5, CSS3
-- **Frameworks & Libraries:** React, Next.js, Tailwind CSS
-- **Testing:** Jest, React Testing Library (RTL)
-- **Tools & Workflow:** Git, GitHub, Vite, ESLint, Prettier
+### What I do
+- Landing pages (HTML, CSS, Tailwind CSS, React basics)
+- Small business websites and WordPress builds
+- Responsive, mobile-first layouts with clear calls to action
+- Hand-coded front-end (no bloated templates)
 
-## 🚀 Current Mission
-- Deepening expertise in advanced Next.js patterns (Server Components, App Router).
-- Building production-ready, fully tested portfolio projects to demonstrate Mid-Level proficiency.
-- Preparing for the German tech market (B1/B2 German language acquisition & cultural integration).
+### Selected concept work
+**Maison Éclat — skincare studio landing page**
+A self-initiated concept study, not a client project.
+- Live concept: `[لینک GitHub Pages را اینجا بگذار]`
+- Design notes (honest rationale): `[لینک design-notes.html را اینجا بگذار]`
 
-## 📫 Connect with Me
-- **Email:** [raminkhoie1992@gmail.com](mailto:raminkhoie1992@gmail.com)
+### Tools I use
+HTML5 · CSS3 · JavaScript · Tailwind CSS · React (learning) · WordPress · Git · GitHub
 
+### Currently learning
+TypeScript, Next.js, and front-end testing. I keep this repository honest: what is listed above is what I can deliver today, not what I plan to learn next year.
 
----
-*Last updated: October 2026 | Building with discipline and purpose.*
+### Available for
+Remote freelance projects — fixed-price landing pages ($200 / 5 days) and small front-end work.
+
+📫 Email: **raminkhoie1992@gmail.com**
