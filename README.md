@@ -10,11 +10,6 @@ Right now I’m focused on **conversion-focused landing pages** — 5 sections, 
 - Responsive, mobile-first layouts with clear calls to action
 - Hand-coded front-end (no bloated templates)
 
-### Selected concept work
-**Maison Éclat — skincare studio landing page**
-A self-initiated concept study, not a client project.
-- Live concept: `[لینک GitHub Pages را اینجا بگذار]`
-- Design notes (honest rationale): `[لینک design-notes.html را اینجا بگذار]`
 
 ### Tools I use
 HTML5 · CSS3 · JavaScript · Tailwind CSS · React (learning) · WordPress · Git · GitHub
